@@ -50,15 +50,17 @@ Options:<br>
 <tr><td>  -nl      </td><td> force newline on OutputDebugString </td></tr>
 
 </table>
+
 <p>
-* the full list of categories is soft-configured from NtTrace.cfg.  As supplied the list is:
+\* the full list of categories is soft-configured from NtTrace.cfg.  As supplied the list is:
 <div>
 Atom, Debug, Device, Environment, File, Job,<br>
 LPC, Memory, Object, Other, Process, Registry,<br>
 Security, Synchronization, Time, Transaction and WOW64.
+</div>
 
 <p>
-<b>Build instructions for Microsoft Visual Studio</b><p>
+### Build instructions for Microsoft Visual Studio
 At a Visual Studio command prompt type `nmake -f NtTrace.mak`
 <p>
 Note for the "not yet dead" Visual Studio 6
